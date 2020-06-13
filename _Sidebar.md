@@ -4,5 +4,5 @@
 
 **Getting Started the Demo Wiki**
 
-* [View first element](https://github.com/daradiba/tutorials/wiki/first)
+* [View Random page 2](https://github.com/daradiba/tutorials/wiki/Random-page-2)
 * [View second element](https://github.com/daradiba/tutorials/wiki/second)
